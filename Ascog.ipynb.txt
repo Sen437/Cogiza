@@ -1,0 +1,646 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "xkpKoZvOb-32"
+      },
+      "outputs": [],
+      "source": [
+        "num1 = float(input(\"Enter first number: \"))\n",
+        "num2 = float(input(\"Enter second number: \"))\n",
+        "\n",
+        "total = num1 + num2\n",
+        "\n",
+        "print(f\"Sum: {total}\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num1 = float(input(\"Enter the first number: \"))\n",
+        "num2 = float(input(\"Enter the second number: \"))\n",
+        "\n",
+        "difference = num1 - num2\n",
+        "print(\"Difference:\", difference)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ma8wydjbcVko",
+        "outputId": "cb88c181-804b-4c97-9842-3e69032a1dee"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the first number: 8\n",
+            "Enter the second number: 4\n",
+            "Difference: 4.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num1 = float(input(\"Enter the first number: \"))\n",
+        "num2 = float(input(\"Enter the second number: \"))\n",
+        "\n",
+        "product = num1 * num2\n",
+        "\n",
+        "print(\"Product:\", product)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "66U4MLTgciJA",
+        "outputId": "eff1ab5e-2f9c-449c-fb14-2b53dfcb7af5"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the first number: 5\n",
+            "Enter the second number: 3\n",
+            "Product: 15.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "first_num = 44\n",
+        "second_num = 5\n",
+        "\n",
+        "print(\"The first number is:\", first_num)\n",
+        "print(\"The second number is:\", second_num)\n",
+        "\n",
+        "quotient_val = first_num // second_num\n",
+        "remainder_val = first_num % second_num\n",
+        "\n",
+        "print(\"The quotient is:\", quotient_val)\n",
+        "print(\"The remainder is:\", remainder_val)\n",
+        "\n",
+        "# Verification\n",
+        "print(\"Verification:\", quotient_val, \"×\", second_num, \"+\", remainder_val, \"=\",\n",
+        "      quotient_val * second_num + remainder_val)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "vBnJ7wL2cxXl",
+        "outputId": "cf57491c-0af4-4e89-e4c3-2e5c24348130"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "The first number is: 44\n",
+            "The second number is: 5\n",
+            "The quotient is: 8\n",
+            "The remainder is: 4\n",
+            "Verification: 8 × 5 + 4 = 44\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "dividend = int(input(\"Enter the dividend: \"))\n",
+        "divisor = int(input(\"Enter the divisor: \"))\n",
+        "\n",
+        "# Calculate remainder using the modulus operator\n",
+        "remainder = dividend % divisor\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"The remainder is: {remainder}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "o0O9AOCDfB8l",
+        "outputId": "7fee590a-e5df-49fa-af1c-ffd31aed9a47"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the dividend: 8\n",
+            "Enter the divisor: 2\n",
+            "The remainder is: 0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num = float(input(\"Enter a number: \"))\n",
+        "\n",
+        "# Calculate the square using the exponent operator (**)\n",
+        "square = num ** 2\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"The square of {num} is {square}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "NdTe-s76fUQ0",
+        "outputId": "2000e154-522c-4b4f-b85e-dc516f76f398"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 4\n",
+            "The square of 4.0 is 16.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "number = float(input(\"Enter a number: \"))\n",
+        "\n",
+        "# Calculate the cube\n",
+        "cube = number**3\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"The cube of {number} is {cube}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "NDye_LaDfsBt",
+        "outputId": "957b9689-38e9-4505-afd7-c6c0e108ed0e"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 3\n",
+            "The cube of 3.0 is 27.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = float(input(\"Enter first number: \"))\n",
+        "b = float(input(\"Enter second number: \"))\n",
+        "c = float(input(\"Enter third number: \"))\n",
+        "\n",
+        "average = (a + b + c) / 3\n",
+        "print(\"Average:\", average)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "mA2Da2yrf8im",
+        "outputId": "240c243d-3fba-45c3-f8b7-1f34f9ccdff3"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 6\n",
+            "Enter second number: 4\n",
+            "Enter third number: 2\n",
+            "Average: 4.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "celsius = float(input(\"Enter temperature in Celsius: \"))\n",
+        "\n",
+        "# Calculate the temperature in Fahrenheit\n",
+        "fahrenheit = (celsius * 9/5) + 32\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"{celsius}°C is equal to {fahrenheit}°F\")"
+      ],
+      "metadata": {
+        "id": "no9pavWvgQMR"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import math\n",
+        "\n",
+        "length = float(input(\"Length of the rectangle: \"))\n",
+        "width = float(input(\"Width of the rectangle: \"))\n",
+        "\n",
+        "perimeter = 2 * (length + width)\n",
+        "area = length * width\n",
+        "cans_needed = math.ceil(area / 100)\n",
+        "\n",
+        "print(f\"The perimeter of the rectangle with length {length} and width {width} is {perimeter:.2f} feet.\")\n",
+        "print(f\"The area of the rectangle with length {length} and width {width} is {area:.2f} square feet.\")\n",
+        "print(f\"The number of cans needed to paint the rectangle are {cans_needed}.\")"
+      ],
+      "metadata": {
+        "id": "wffWmGjMr34V"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "length = float(input(\"Enter the length of the rectangle: \"))\n",
+        "width = float(input(\"Enter the width of the rectangle: \"))\n",
+        "\n",
+        "# Calculate the perimeter\n",
+        "perimeter = 2 * (length + width)\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"The perimeter of the rectangle is: {perimeter}\")"
+      ],
+      "metadata": {
+        "id": "vx88nfg8sj98",
+        "outputId": "fd7a07ea-570b-4f37-b760-269ad9e0620e",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the length of the rectangle: 6\n",
+            "Enter the width of the rectangle: 8\n",
+            "The perimeter of the rectangle is: 28.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "length = 5\n",
+        "width = 8\n",
+        "\n",
+        "area = length * width\n",
+        "print(\"Area of the rectangle:\", area)\n",
+        "# Output: Area of the rectangle: 40"
+      ],
+      "metadata": {
+        "id": "Xbng_qS2sveS"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the radius from the user\n",
+        "radius = float(input(\"Enter the radius of the circle: \"))\n",
+        "\n",
+        "# Calculate the area using 3.14 as pi\n",
+        "area = 3.14 * (radius**2)\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"The area of the circle is: {area}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "IboxLRMvs_y8",
+        "outputId": "8dc2d4a5-1edd-420b-f7de-4c7537c09a88"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the radius of the circle: 6\n",
+            "The area of the circle is: 113.04\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Input principal amount, rate of interest, and time period\n",
+        "principal = float(input(\"Enter the principal amount (P): \"))\n",
+        "rate = float(input(\"Enter the annual interest rate (R) in %: \"))\n",
+        "time = float(input(\"Enter the time period (T) in years: \"))\n",
+        "\n",
+        "# Calculate simple interest\n",
+        "simple_interest = (principal * rate * time) / 100\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"Simple Interest (SI) = {simple_interest:.2f}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Wwt5UsVVtS3U",
+        "outputId": "2e6484cf-b848-471d-99c8-f3f52f8bfc56"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the principal amount (P): 800\n",
+            "Enter the annual interest rate (R) in %: 700\n",
+            "Enter the time period (T) in years: 6.30\n",
+            "Simple Interest (SI) = 35280.00\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the original price of the product from the user\n",
+        "price = float(input(\"Enter the product price: \"))\n",
+        "\n",
+        "# Calculate 18% GST\n",
+        "gst_rate = 0.18\n",
+        "gst_amount = price * gst_rate\n",
+        "\n",
+        "# Calculate the final total amount\n",
+        "total_amount = price + gst_amount\n",
+        "\n",
+        "# Display the results\n",
+        "print(f\"GST Amount (18%): ₹{gst_amount:.2f}\")\n",
+        "print(f\"Total Amount: ₹{total_amount:.2f}\")"
+      ],
+      "metadata": {
+        "id": "WQie3RymtvcI",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "ce18c8b6-2b08-4372-b3e2-fb89585351ce"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the product price: 800\n",
+            "GST Amount (18%): ₹144.00\n",
+            "Total Amount: ₹944.00\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the total minutes from the user\n",
+        "total_minutes = int(input(\"Enter the total number of minutes: \"))\n",
+        "\n",
+        "# Calculate hours and remaining minutes\n",
+        "hours = total_minutes // 60\n",
+        "remaining_minutes = total_minutes % 60\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"{total_minutes} minutes is equal to {hours} hour(s) and {remaining_minutes}minute(s).\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_9IqlKPNuRle",
+        "outputId": "e1cb6c58-8c81-4118-fa84-689e78bedea6"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the total number of minutes: 60\n",
+            "60 minutes is equal to 1 hour(s) and 0minute(s).\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the total number of days from the user\n",
+        "total_days = int(input(\"Enter the number of days: \"))\n",
+        "\n",
+        "# Calculate weeks using integer division\n",
+        "weeks = total_days // 7\n",
+        "\n",
+        "# Calculate remaining days using modulus\n",
+        "remaining_days = total_days % 7\n",
+        "\n",
+        "# Display the result\n",
+        "print(f\"{total_days} days is equal to {weeks} week(s) and {remaining_days} day(s).\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "vdhKEgHQuy04",
+        "outputId": "203c015d-717a-45d7-f137-4ccaf3a8e9cd"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the number of days: 7\n",
+            "7 days is equal to 1 week(s) and 0 day(s).\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "cost_price = float(input(\"Enter cost price: \"))\n",
+        "selling_price = float(input(\"Enter selling price: \"))\n",
+        "\n",
+        "if selling_price > cost_price:\n",
+        "  profit = selling_price - cost_price\n",
+        "  print(f\"Profit: {profit:.2f}\")\n",
+        "elif cost_price > selling_price:\n",
+        "  loss = cost_price - selling_price\n",
+        "  print(f\"Loss: {loss:.2f}\")\n",
+        "else:\n",
+        "  print(\"No profit, no loss.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "weaDF8oQvbHQ",
+        "outputId": "0cf793fd-6ac0-4282-bfe9-363a6c9cb9bf"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter cost price: 700\n",
+            "Enter selling price: 800\n",
+            "Profit: 100.00\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get input values for a and b from the user\n",
+        "a = float(input(\"Enter the value of a: \"))\n",
+        "b = float(input(\"Enter the value of b: \"))\n",
+        "\n",
+        "# Calculate (a + b)^2\n",
+        "result = (a + b) ** 2\n",
+        "\n",
+        "# Display the output\n",
+        "print(\"The value of (a + b)^2 is:\", result)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pPoBIEXHwaf2",
+        "outputId": "8dd41096-0437-4cc0-b891-a029375cb8aa"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the value of a: 8\n",
+            "Enter the value of b: 8\n",
+            "The value of (a + b)^2 is: 256.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get input values for a and b from the user\n",
+        "a = float(input(\"Enter the value of a: \"))\n",
+        "b = float(input(\"Enter the value of b: \"))\n",
+        "\n",
+        "# Calculate the expression a^2 + b^2 + 2ab\n",
+        "result = (a ** 2) + (b ** 2) + (2 * a * b)\n",
+        "\n",
+        "# Display the result\n",
+        "print(\"The value of the expression is:\", result)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "wS6mKTilw5We",
+        "outputId": "03f52298-6541-4fd7-ef5b-ea4984712f7b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the value of a: 5\n",
+            "Enter the value of b: 3\n",
+            "The value of the expression is: 64.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "marks = [85, 90, 78, 88, 94]\n",
+        "max_marks_per_subject = 100\n",
+        "\n",
+        "total_marks = sum(marks)\n",
+        "max_total = len(marks) * max_marks_per_subject\n",
+        "percentage = (total_marks / max_total) * 100\n",
+        "\n",
+        "print(f\"Total Marks: {total_marks}/{max_total}\")\n",
+        "print(f\"Percentage: {percentage:.2f}%\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Yap29cMKxNER",
+        "outputId": "11915f0a-9c2a-43e6-811a-68b081939971"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Total Marks: 435/500\n",
+            "Percentage: 87.00%\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
